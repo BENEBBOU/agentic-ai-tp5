@@ -1,0 +1,18 @@
+# Environnements et caches
+.venv/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.pytest_cache/
+# Secrets
+.env
+# Journaux
+*.log
+
+# Sorties générées (index, extractions)
+chroma_db/
+resultats_pdf/
+data/_schemas/
+# Notebooks de cours originaux (non redistribués)
+agentic_ai_with_langchain_V3*.ipynb
+demo-langgraph.ipynb

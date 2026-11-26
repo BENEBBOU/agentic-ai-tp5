@@ -1,0 +1,23 @@
+[project]
+name = "tp5"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "chromadb>=1.5.9",
+    "ipykernel>=7.4.0",
+    "langchain>=1.5.2",
+    "langchain-mcp-adapters>=0.3.2",
+    "langchain-openai>=1.8.5",
+    "langgraph>=1.2.24",
+    "matplotlib>=3.11.2",
+    "mcp[cli]>=1.30.0",
+    "nbconvert>=7.17.2",
+    "open-clip-torch>=4.2.2",
+    "pillow>=13.0.0",
+    "pymupdf>=2.2",
+    "python-dotenv>=1.2.4",
+    "torch>=2.15.0",
+    "torchvision>=0.29.2",
+]

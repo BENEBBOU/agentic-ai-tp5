@@ -1,0 +1,34 @@
+[
+  {
+    "numero_serie": "AQ7-2025-00412",
+    "produit": "AquaClean 7000",
+    "client": "Client A",
+    "date_achat": "2025-06-14",
+    "extension_serenite": false,
+    "remarques": ""
+  },
+  {
+    "numero_serie": "AQ7-2022-01977",
+    "produit": "AquaClean 7000",
+    "client": "Client B",
+    "date_achat": "2022-09-03",
+    "extension_serenite": false,
+    "remarques": ""
+  },
+  {
+    "numero_serie": "FA12-2024-00088",
+    "produit": "FrostAir 12",
+    "client": "Client C",
+    "date_achat": "2024-02-20",
+    "extension_serenite": true,
+    "remarques": ""
+  },
+  {
+    "numero_serie": "BS2-2025-03150",
+    "produit": "Barista S2",
+    "client": "Client D",
+    "date_achat": "2025-11-02",
+    "extension_serenite": false,
+    "remarques": "Appareil ouvert par un réparateur non agréé (signalé lors d'un précédent passage)."
+  }
+]
